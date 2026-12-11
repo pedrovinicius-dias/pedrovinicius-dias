@@ -10,13 +10,13 @@ Sou um desenvolvedor **Full Stack** apaixonado por tecnologia e em constante evo
 
 ### 🎨 Front-end
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,flutter,dart&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,js,typescript,flutter,dart&theme=dark" />
 
 <br>
 
 ### ⚙️ Back-end
 
-<img src="https://skillicons.dev/icons?i=laravel,php,java,kotlin,python&theme=dark" />
+<img src="https://skillicons.dev/icons?i=laravel,php,c,python&theme=dark" />
 
 <br>
 
@@ -28,7 +28,7 @@ Sou um desenvolvedor **Full Stack** apaixonado por tecnologia e em constante evo
 
 ### 🧰 Ferramentas
 
-<img src="https://skillicons.dev/icons?i=idea,vscode,androidstudio,git,github,vercel&theme=dark" />
+<img src="https://skillicons.dev/icons?i=vscode,androidstudio,git,github,obsidian,vercel&theme=dark" />
 
 </div>
 
